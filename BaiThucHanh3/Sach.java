@@ -1,4 +1,4 @@
-package BaiThucHanh3_4;
+package BaiThucHanh3;
 
 import java.util.Scanner;
 
